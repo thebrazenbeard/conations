@@ -15,6 +15,8 @@ from datetime import date
 from pathlib import Path
 
 
+import utils.transport
+import utils.session
 EVENT_KINDS = frozenset({"ADD", "REVISE", "CONTRADICT", "REVOKE", "COMPLETE", "REVIEW"})
 EVENT_PATH = re.compile(r"^events/(?P<day>\d{4}-\d{2}-\d{2})/[a-z0-9][a-z0-9-]*\.md$")
 INDEX_LINK = re.compile(
@@ -239,6 +241,12 @@ def build_manifest(
     does not disclose event prose through exceptions. Explicit local diagnostic
     mode is separate and must never be treated as safe to replicate remotely.
     """
+    # Python annotations do not enforce boolean parameters at runtime. Truthy
+    # strings such as "false" must not opt into private field disclosure.
+    if any(type(flag) is not bool for flag in (
+        include_path, include_subject, include_status, include_diagnostics,
+    )):
+        raise ManifestError("invalid disclosure option")
     try:
         return _build_manifest_unchecked(
             root, include_path=include_path, include_subject=include_subject,
