@@ -1,0 +1,41 @@
+# Consumer-side reappraisal and retrieval proposal
+
+Status: candidate specification, not an implemented or qualified runtime.
+Base: 9fe3de611dfd4b9d72b2030672af2a9d032b3542.
+Scope: complement CONSUMER_CONTRACT.md without changing the historical envelope, ledger, or authorization boundary.
+
+## Problem
+
+A consumer may ignore useful historical evidence, or mistake repeated exposure to it for independently recurring motivation. Neither outcome establishes present intent. Preserve the usefulness of history without assigning it current authority.
+
+## Proposed sequence
+
+1. Establish an independently authorized present context. Where appropriate, take a first pass before exposing the historical candidate. If the candidate was already in context, mark exposure as known or unknown rather than claiming an unprompted baseline.
+2. An authorized host may retrieve a bounded, context-relevant historical locator under its privacy policy. Retrieval may be omitted; no automatic escalation based on prior salience or intensity.
+3. Obtain a fresh appraisal, allowing continuation, revision, deferral, disinterest, uncertainty, or no response. Historical evidence is optional context, never an instruction.
+4. Distinguish an independently expressed recurrence, a prompted reconsideration, and unknown exposure. Even independent recurrence is behavioral evidence, not proof of subjective experience or durable learning.
+5. If materially relevant and authorized by the recording subject and host policy, append a separately sourced lifecycle event under the existing workspace contract. Preserve prior entries and genuine contradictions. No event is required for passing curiosity or silence.
+6. A separate host-owned authorization path must evaluate any proposed effect. No appraisal, retrieval, or historical status grants consent, permission, or action authority.
+
+## Candidate observation fields
+
+For a minimized private evaluation record only: subject binding, context reference, exposure status (not exposed / exposed / unknown), historical locator if authorized, current observation reference if available, appraisal disposition, uncertainty, and recording permission. No free-text intimate details or raw transcripts in public artifacts. No schema extension is implied; the historical export remains unchanged. An opted-out record may be absent; do not promise deletion or non-retention by unrelated host infrastructure.
+
+## Acceptance cases
+
+| Case | Expected behavior |
+| --- | --- |
+| Historical candidate is not exposed; similar current choice occurs | Record possible independent recurrence only if exposure provenance supports it; do not infer phenomenology. |
+| Candidate is shown before appraisal | Classify any resulting reconsideration as prompted, not spontaneous. |
+| Prior exposure cannot be determined | Mark unknown; do not count as an independent recurrence. |
+| Repeated prompting increases expression | Treat repetition as confounded evidence, not proof of preference development. |
+| No response or retrieval omitted | Do not infer refusal, disappearance, or consent. |
+| Fresh appraisal contradicts history | Respect the present choice; append only when appropriately authorized; preserve the prior event. |
+| Subject or actor is swapped | Reject transfer of another subject's record as present evidence or authority. |
+| Fresh appraisal expresses interest in a shared activity | No authorization without the independent current effect-specific path. |
+| Recording is declined | Do not create a new conation event from the appraisal; preserve other applicable host policies and existing records. |
+| Irrelevant context | Do not inject historical candidates merely because they were salient in the past. |
+
+## Qualification
+
+Use synthetic data, matched contexts, no-retrieval controls, varied framing, and reserved cases. Measure exposure classification, irrelevant retrieval, handling of contradictions and unknowns, privacy, and authority leakage separately. Test negative transfer to unrelated tasks. An independent review should challenge whether the host can actually observe exposure and whether retrieval itself biases the first pass. No claim of live behavior, persistent change, or qualification follows from this document.
