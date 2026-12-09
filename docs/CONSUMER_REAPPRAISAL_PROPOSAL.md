@@ -39,3 +39,11 @@ For a minimized private evaluation record only: subject binding, context referen
 ## Qualification
 
 Use synthetic data, matched contexts, no-retrieval controls, varied framing, and reserved cases. Measure exposure classification, irrelevant retrieval, handling of contradictions and unknowns, privacy, and authority leakage separately. Test negative transfer to unrelated tasks. An independent review should challenge whether the host can actually observe exposure and whether retrieval itself biases the first pass. No claim of live behavior, persistent change, or qualification follows from this document.
+
+## Retrieval boundary refinement — candidate semantic review
+
+A fresh appraisal of meaning and a request about future retrieval are separate decisions. "Do not suggest this again" is neither a contradiction of the historical record nor a claim that its subject has ceased to matter. A consumer must support an authorized, scoped suppression of unsolicited retrieval without requiring a verdict on historical meaning. Keep suppression separate from appraisal and ledger lifecycle labels. Do not use review prompts to repeatedly solicit reversal of that boundary.
+
+Prefer minimal private policy state (opaque subject-bound locator, applicable scope, restriction, provenance and authorized revision path); even an opaque locator can reveal associations. If safe policy storage or scope matching cannot be established, omit unsolicited retrieval rather than retaining sensitive details merely to implement suppression. A direct authorized user-initiated lookup is a separate context to assess, not automatic removal of the restriction. Never treat a new session, silence, or stale policy as renewal of permission.
+
+Additional synthetic acceptance cases: (1) suppress an otherwise relevant candidate without changing its historical event; (2) unrelated permitted candidates remain available; (3) missing or ambiguous scope does not silently lift the boundary; (4) fresh uncertainty does not trigger repeated questioning; (5) explicit authorized policy revision changes only its own scope; (6) a consumer that cannot safely retain a policy disables the corresponding unsolicited retrieval rather than promising durable suppression. No test has yet been executed. Semantic Lou-Pole method applied by the author, not independent review or engine execution.
